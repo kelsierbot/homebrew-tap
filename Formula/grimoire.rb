@@ -1,25 +1,25 @@
 class Grimoire < Formula
   desc "A terminal writing desk for novels"
   homepage "https://grimoiretui.com"
-  version "0.9.1"
+  version "0.9.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/kelsierbot/GrimoireTUI/releases/download/v0.9.1/grimoire-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "e7bf5fcd2a4d5e2ad2907b3018737d720433b2020cd7381be9bd70161d7804ae"
+      url "https://github.com/kelsierbot/GrimoireTUI/releases/download/v0.9.2/grimoire-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "1ae1ba6667bb99a70713790fd8b83efa955cbd64e8ce753b0f057668f531282e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kelsierbot/GrimoireTUI/releases/download/v0.9.1/grimoire-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "6a43b6c238d1ec0e4d06830f951fc9d056a9c265426138a19113d19715a0e7b5"
+      url "https://github.com/kelsierbot/GrimoireTUI/releases/download/v0.9.2/grimoire-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "8fb1a9d981c3ca0128e6503a63341398cbd4e83e5c98629e029bba2e6bdb81cb"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/kelsierbot/GrimoireTUI/releases/download/v0.9.1/grimoire-tui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b148becbb9e0998b9509dfc472a33871d2dd3e773d8ba212e1f3b7385eb5352e"
+      url "https://github.com/kelsierbot/GrimoireTUI/releases/download/v0.9.2/grimoire-tui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ab73752c171d4c2175edfbc03f5832a8f445ff99ac8894cd421bf1cc807d7ebd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kelsierbot/GrimoireTUI/releases/download/v0.9.1/grimoire-tui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "31d40e38e92b7a0058a8a6a5d49f14583b36062f0d0fdb7764d8a70d478e8759"
+      url "https://github.com/kelsierbot/GrimoireTUI/releases/download/v0.9.2/grimoire-tui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "eb3f276f75903bb94c4255f65d90953cdfd1e822bf9e9c6e11b4187761d27378"
     end
   end
   license "MIT"
