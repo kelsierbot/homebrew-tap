@@ -3,8 +3,8 @@ class PetParty < Formula
 
   desc "Pixel pets and agent tools for the Herdr terminal"
   homepage "https://github.com/kelsierbot/pet-party-for-herdr"
-  url "https://github.com/kelsierbot/pet-party-for-herdr/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "f6e1650cede3943f2df1e681c99ac5d6c47d5e71271f8802d9b896295086203d"
+  url "https://github.com/kelsierbot/pet-party-for-herdr/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "461c02a71c4c48e4981bd04568b8c017b4e97055725086fdd99ec2beaad6750e"
   license "MIT"
 
   depends_on "python@3.15"
